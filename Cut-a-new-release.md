@@ -1,5 +1,3 @@
-# Cut a New Release
-
 `ponder-lab/WALA` maintains one long-lived branch per WALA minor version (`v1.6`, `v1.7`, ...) whose `com.ibm.wala-repository/` directory holds a pre-built p2 update site. Eclipse-PDE consumers (e.g., `ponder-lab/Hybridize-Functions-Refactoring`) point at the raw GitHub URL of that directory on the appropriate branch.
 
 When an Ariadne (`wala/ML`) release advances its WALA dependency to a new minor version, a new branch on `ponder-lab/WALA` must be cut carrying a fat-bundle p2 site for that WALA version.
